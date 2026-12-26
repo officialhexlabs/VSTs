@@ -12,7 +12,7 @@ VST3 plugin and standalone app for Windows.
 - **Stretch** – slow down, speed up and warp the sound with Speed, Curve and Warp knobs and a speed curve you draw yourself. Loop it, play it once, or ping-pong.
 - **Sequencer** – a step sequencer for the wobbles.
 - **FX bus** – filter with its own LFO, drive, chorus, tempo-locked delay and reverb, fed by a send knob on each layer.
-- **136 presets** sorted by type: Bass, Sub Bass, Growl, Lead, Rip, Drip, FX. Save your own too.
+- **151 presets** sorted by type: Bass, Sub Bass, Growl, Lead, Rip, Drip, Tape, FX. The Tape group has rewinds, tape stops, spin-ups and scratches. Save your own too.
 - A built-in output limiter, so presets do not clip.
 
 ## Install
